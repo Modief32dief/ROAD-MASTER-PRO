@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10243a">
+<meta name="description" content="ROAD ENGINEERING PRO - مساعد مهندس الطرق | Developed by Mostafa Daif">
+<meta name="author" content="Mostafa Daif">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<title>ROAD ENGINEERING PRO | Mostafa Daif</title>
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" data-page="home"><span class="logo">RE</span><span><b>ROAD ENGINEERING PRO</b><small>مساعد مهندس الطرق المتكامل</small><small class="creator-mark">Developed by <strong>Mostafa Daif</strong></small></span></button>
+  <div class="top-actions"><button id="langBtn" class="ghost">EN</button><button id="accountBtn" class="ghost account-btn" aria-label="الحساب">👤 حساب</button><button id="themeBtn" class="ghost" aria-label="تغيير المظهر">◐</button><button id="installBtn" class="primary" hidden>تثبيت التطبيق</button></div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+  <div class="profile"><div class="avatar">RE</div><div><b>مساعد مهندس الطرق</b><small>ROAD ENGINEERING PRO</small><small class="profile-creator">By Mostafa Daif</small></div></div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="home">⌂ <span>الرئيسية</span></button>
+    <button class="nav-item" data-page="quantity">▦ <span>حاسبات الكميات</span></button>
+    <button class="nav-item" data-page="interlock">▩ <span>الإنترلوك</span></button>
+    <button class="nav-item" data-page="tools">⚒ <span>أدوات هندسية إضافية</span></button>
+    <button class="nav-item" data-page="survey">⌖ <span>المساحة والتصميم</span></button>
+    <button class="nav-item" data-page="equipment">⚙ <span>المعدات والإنتاجية</span></button>
+    <button class="nav-item" data-page="finance">＄ <span>التكاليف والمستخلصات</span></button>
+    <button class="nav-item" data-page="roadmaster">▧ <span>Road Quantity Master PRO</span></button>
+    <button class="nav-item" data-page="boq">▤ <span>محلل جدول الكميات BOQ</span></button>
+    <button class="nav-item" data-page="quality">✓ <span>الجودة والسلامة</span></button>
+    <button class="nav-item" data-page="techoffice">▣ <span>Technical Office PRO</span></button>
+    <button class="nav-item" data-page="project">▤ <span>إدارة المشروع</span></button>
+    <button class="nav-item" data-page="daily">▣ <span>التقرير اليومي</span></button>
+    <button class="nav-item" data-page="stock">▥ <span>المخزون والصيانة</span></button>
+    <button class="nav-item" data-page="library">⌕ <span>المكتبة الهندسية</span></button>
+    <button class="nav-item" data-page="smart">✦ <span>مركز التخطيط الذكي</span></button>
+    <button class="nav-item" data-page="ai">🤖 <span>المساعد الهندسي بالذكاء الاصطناعي</span></button>
+    <button class="nav-item" data-page="settings">⚙ <span>الإعدادات والنسخ الاحتياطي</span></button>
+  </nav>
+  <div class="side-note"><span id="networkDot" class="online-dot"></span><span id="networkLabel">جارٍ فحص الاتصال...</span><small>Online + Offline · ROAD ENGINEERING PRO</small></div>
+</aside>
+<main id="main">
+<section class="page active" id="home">
+  <div class="hero"><div><span class="eyebrow">ROAD ENGINEERING WORKSPACE</span><h1>كل أدوات مهندس الطرق في مكان واحد</h1><p class="hero-credit">Created &amp; Developed by <strong>Mostafa Daif</strong></p><p>احسب، خطط، راجع، واستلم أعمال مشروعك من المكتب أو الموقع.</p><div class="hero-actions"><button class="primary" data-go="quantity">ابدأ الحسابات</button><button class="outline-light" data-go="daily">سجل تقرير الموقع</button></div></div><div class="hero-road">ROAD<br>PRO</div></div>
+  <div class="stats">
+    <article class="stat"><span>أدوات وحاسبات</span><strong>20+</strong><small>للكميات والإنتاجية والتكلفة</small></article>
+    <article class="stat"><span>إدارة المشروع</span><strong id="projectCount">0</strong><small>مشروعات محفوظة على جهازك</small></article>
+    <article class="stat"><span>سجل الموقع</span><strong id="reportCount">0</strong><small>تقارير يومية محفوظة</small></article>
+    <article class="stat"><span>اللغة</span><strong>AR / EN</strong><small>واجهة عربية وإنجليزية</small></article>
+  </div>
+  <h2>الوصول السريع</h2>
+  <div class="tiles">
+    <button class="tile blue" data-go="quantity"><i>▦</i><b>حاسبات الكميات</b><small>أسفلت · رش · حجم · حفر وردم</small></button>
+    <button class="tile green" data-go="interlock"><i>▩</i><b>الإنترلوك</b><small>قطع · رمل · أساس · تكلفة</small></button>
+    
+    <button class="tile green" data-go="equipment"><i>⚙</i><b>إنتاجية المعدات</b><small>نقل · فرش · دمك · تشغيل</small></button>
+    <button class="tile purple" data-go="finance"><i>＄</i><b>التكاليف والأرباح</b><small>تحليل التكلفة وصافي الربح</small></button>
+    <button class="tile orange" data-go="quality"><i>✓</i><b>الجودة والسلامة</b><small>قوائم فحص ومتابعة</small></button>
+    <button class="tile teal" data-go="survey"><i>⌖</i><b>المساحة والتصميم</b><small>ميول ومناسيب ومنحنيات</small></button>
+    <button class="tile slate" data-go="project"><i>▤</i><b>إدارة المشروع</b><small>مهام ونسب إنجاز ومواعيد</small></button>
+    <button class="tile teal" data-go="smart"><i>✦</i><b>مركز التخطيط الذكي</b><small>تخطيط الرصف · أسطول النقل · التكلفة</small></button>
+  </div>
+  <h2>لوحة مؤشرات المشروع</h2>
+  <div class="stats v4-dashboard">
+    <article class="stat"><span>بنود جدول الكميات</span><strong id="dashBoqCount">0</strong><small>بنود محفوظة</small></article>
+    <article class="stat"><span>إجمالي قيمة BOQ</span><strong id="dashBoqValue">0</strong><small>حسب الأسعار المدخلة</small></article>
+    <article class="stat"><span>ساعات تشغيل المعدات</span><strong id="dashMachineHours">0</strong><small>إجمالي الساعات المسجلة</small></article>
+    <article class="stat"><span>استهلاك الوقود</span><strong id="dashFuel">0</strong><small>لتر مسجل</small></article>
+  </div>
+  <p class="notice">تنبيه هندسي: النتائج تقديرية للمساعدة في الحساب. يجب مراجعتها طبقاً لمواصفات العقد والكود المعتمد وتعليمات الاستشاري قبل التنفيذ أو الاعتماد.</p>
+</section>
+
+<section class="page" id="quantity">
+  <div class="page-head"><div><span class="eyebrow">QUANTITY TAKEOFF</span><h1>حاسبات الكميات</h1><p>أدخل الأبعاد والقيم ثم احسب النتائج مع الوحدات. تشمل الحاسبات الأسفلت والرش والحفر والردم وطبقات الرصف والخرسانة ومتابعة الكميات.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>كمية الأسفلت</h3><div class="fields">
+      <label>الطول (م)<input id="aLen" type="number" min="0" value="1000"></label>
+      <label>العرض (م)<input id="aWid" type="number" min="0" value="7.5"></label>
+      <label>السمك (سم)<input id="aThk" type="number" min="0" value="5"></label>
+      <label>الكثافة (طن/م³)<input id="aDen" type="number" min="0" step=".01" value="2.35"></label>
+      <label>الهالك (%)<input id="aWaste" type="number" min="0" value="3"></label>
+      <label>حمولة الشاحنة (طن) - اختياري<input id="aTruck" type="number" min="0" step="0.1" value="25"></label>
+    </div><button class="primary full" id="asphaltBtn">احسب كمية الأسفلت</button><output id="asphaltResult" class="result">—</output></article>
+    <article class="panel"><h3>كمية MC / RC</h3><div class="fields">
+      <label>المساحة (م²)<input id="sArea" type="number" min="0" value="7500"></label>
+      <label>معدل الرش (لتر/م²)<input id="sRate" type="number" min="0" step=".05" value=".8"></label>
+      <label>هالك (%)<input id="sWaste" type="number" min="0" value="5"></label>
+    </div><button class="primary full" id="sprayBtn">احسب كمية الرش</button><output id="sprayResult" class="result">—</output></article>
+    <article class="panel"><h3>المساحة والحجم</h3><div class="fields">
+      <label>الطول (م)<input id="vLen" type="number" min="0" value="100"></label>
+      <label>العرض (م)<input id="vWid" type="number" min="0" value="8"></label>
+      <label>السمك (م)<input id="vThk" type="number" min="0" step=".01" value=".25"></label>
+    </div><button class="primary full" id="volumeBtn">احسب المساحة والحجم</button><output id="volumeResult" class="result">—</output></article>
+    <article class="panel"><h3>الحفر والردم بطريقة متوسط المساحتين</h3><div class="fields">
+      <label>مساحة القطاع الأول (م²)<input id="eA1" type="number" min="0" value="12"></label>
+      <label>مساحة القطاع الثاني (م²)<input id="eA2" type="number" min="0" value="15"></label>
+      <label>المسافة بين القطاعين (م)<input id="eDist" type="number" min="0" value="20"></label>
+      <label>مساحة القطاع الأوسط (م²) - اختياري لطريقة سيمبسون<input id="eAm" type="number" min="0" step="0.01" placeholder="اتركه فارغاً لتجاهلها"></label>
+    </div><button class="primary full" id="earthBtn">احسب الحجم</button><output id="earthResult" class="result">—</output></article>
+    <article class="panel"><h3>كميات طبقات الرصف (Subbase / Base)</h3><div class="fields">
+      <label>الطول (م)<input id="lLen" type="number" min="0" value="1000"></label>
+      <label>العرض (م)<input id="lWid" type="number" min="0" value="8"></label>
+      <label>السمك بعد الدمك (سم)<input id="lThk" type="number" min="0" value="20"></label>
+      <label>معامل الحجم المفكك / المدموك<input id="lFactor" type="number" min="0.01" step="0.01" value="1.25"></label>
+      <label>الكثافة الجافة المستهدفة (طن/م³)<input id="lDen" type="number" min="0" step="0.01" value="2.1"></label>
+      <label>الهالك (%)<input id="lWaste" type="number" min="0" value="3"></label>
+      <label>حمولة القلاب (طن)<input id="lTruck" type="number" min="0" step="0.1" value="20"></label>
+    </div><button class="primary full" id="layerBtn">احسب كميات الطبقة</button><output id="layerResult" class="result">—</output></article>
+    <article class="panel"><h3>حجم الخرسانة والفرشة</h3><div class="fields">
+      <label>الطول (م)<input id="bLen" type="number" min="0" value="100"></label>
+      <label>العرض (م)<input id="bWid" type="number" min="0" value="0.3"></label>
+      <label>السمك (سم)<input id="bThk" type="number" min="0" value="15"></label>
+      <label>هالك الخرسانة (%)<input id="bWaste" type="number" min="0" value="5"></label>
+    </div><button class="primary full" id="concreteBtn">احسب حجم الخرسانة</button><output id="concreteResult" class="result">—</output></article>
+    <article class="panel"><h3>البردورات</h3><div class="fields">
+      <label>إجمالي الطول (م)<input id="cLen" type="number" min="0" value="500"></label>
+      <label>طول البردورة (م)<input id="cUnit" type="number" min="0.01" step=".01" value=".5"></label>
+      <label>هالك (%)<input id="cWaste" type="number" min="0" value="2"></label>
+    </div><button class="primary full" id="curbBtn">احسب العدد</button><output id="curbResult" class="result">—</output></article>
+    <article class="panel"><h3>دهانات تخطيط الطرق</h3><div class="fields">
+      <label>طول الخط (م)<input id="mLen" type="number" min="0" value="1000"></label>
+      <label>عرض الخط (م)<input id="mWid" type="number" min="0" step=".01" value=".1"></label>
+      <label>معدل الاستهلاك (كجم/م²)<input id="mRate" type="number" min="0" step=".1" value=".5"></label>
+    </div><button class="primary full" id="markBtn">احسب كمية الدهان</button><output id="markResult" class="result">—</output></article>
+  </div>
+</section>
+
+<section class="page" id="survey">
+  <div class="page-head"><div><span class="eyebrow">SURVEY & GEOMETRY</span><h1>المساحة والتصميم الهندسي</h1><p>حسابات مساعدة للمناسيب والميول والمنحنيات.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>حساب الميل الطولي</h3><div class="fields"><label>المنسوب الأول (م)<input id="gZ1" type="number" value="12.5" step=".001"></label><label>المنسوب الثاني (م)<input id="gZ2" type="number" value="14" step=".001"></label><label>المسافة الأفقية (م)<input id="gDist" type="number" value="100" min=".001"></label></div><button class="primary full" id="gradeBtn">احسب الميل</button><output id="gradeResult" class="result">—</output></article>
+    <article class="panel"><h3>الميل العرضي / التعلية</h3><div class="fields"><label>فرق المنسوب (سم)<input id="crossH" type="number" value="15"></label><label>عرض الطريق (م)<input id="crossW" type="number" value="7.5" min=".001"></label></div><button class="primary full" id="crossBtn">احسب الميل العرضي</button><output id="crossResult" class="result">—</output></article>
+    <article class="panel"><h3>الإحداثيات والمسافة بين نقطتين</h3><div class="fields"><label>نقطة 1 - X<input id="x1" type="number" value="1000"></label><label>نقطة 1 - Y<input id="y1" type="number" value="2000"></label><label>نقطة 2 - X<input id="x2" type="number" value="1100"></label><label>نقطة 2 - Y<input id="y2" type="number" value="2050"></label></div><button class="primary full" id="coordBtn">احسب المسافة والاتجاه</button><output id="coordResult" class="result">—</output></article>
+    <article class="panel"><h3>منحنى أفقي دائري مبسط</h3><div class="fields"><label>نصف القطر R (م)<input id="curveR" type="number" min=".01" value="300"></label><label>زاوية الانحراف Δ (درجة)<input id="curveD" type="number" min=".01" max="179.9" value="30"></label></div><button class="primary full" id="curveBtn">احسب عناصر المنحنى</button><output id="curveResult" class="result">—</output></article>
+  </div>
+</section>
+
+<section class="page" id="equipment">
+  <div class="page-head"><div><span class="eyebrow">PLANT & PRODUCTIVITY</span><h1>المعدات والإنتاجية</h1><p>تقدير الإنتاجية بناءً على سعة المعدة وزمن الدورة وكفاءة التشغيل.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>إنتاجية المعدة / القلاب</h3><div class="fields"><label>سعة المعدة (طن أو م³)<input id="pCap" type="number" min="0" value="20"></label><label>زمن الدورة (دقيقة)<input id="pCycle" type="number" min=".01" value="30"></label><label>كفاءة التشغيل (%)<input id="pEff" type="number" min="0" max="100" value="80"></label><label>ساعات العمل<input id="pHours" type="number" min="0" value="8"></label><label>عدد المعدات<input id="pCount" type="number" min="1" value="1"></label></div><button class="primary full" id="prodBtn">احسب الإنتاجية</button><output id="prodResult" class="result">—</output></article>
+    <article class="panel"><h3>عدد القلابات المطلوبة للفرادة</h3><div class="fields"><label>إنتاجية الفرادة (طن/ساعة)<input id="paverRate" type="number" min=".01" value="120"></label><label>سعة القلاب (طن)<input id="truckCap" type="number" min=".01" value="20"></label><label>زمن دورة القلاب (دقيقة)<input id="truckCycle" type="number" min=".01" value="45"></label><label>كفاءة التشغيل (%)<input id="truckEff" type="number" min="1" max="100" value="85"></label></div><button class="primary full" id="trucksBtn">احسب عدد القلابات</button><output id="trucksResult" class="result">—</output></article>
+  </div>
+  <div class="panel"><h3>ملاحظات تشغيلية</h3><p>راجع مسافة النقل، أزمنة التحميل والتفريغ، حالة الطريق، التوقفات، درجات الحرارة، وتنسيق التوريد. النتائج لا تغني عن قياس الإنتاج الفعلي بالموقع.</p></div>
+</section>
+
+<section class="page" id="finance">
+  <div class="page-head"><div><span class="eyebrow">COST CONTROL</span><h1>التكاليف والمستخلصات</h1><p>تحليل مبسط للتكلفة والربحية ونسبة المستخلص.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>تحليل التكلفة وصافي الربح</h3><div class="fields"><label>قيمة الإيراد<input id="fRevenue" type="number" min="0" value="1000000"></label><label>تكلفة المواد<input id="fMaterials" type="number" min="0" value="450000"></label><label>تكلفة العمالة<input id="fLabor" type="number" min="0" value="120000"></label><label>تكلفة المعدات<input id="fEquip" type="number" min="0" value="180000"></label><label>مصروفات أخرى<input id="fOther" type="number" min="0" value="50000"></label></div><button class="primary full" id="profitBtn">احسب صافي الربح</button><output id="profitResult" class="result">—</output></article>
+    <article class="panel"><h3>حساب المستخلص</h3><div class="fields"><label>قيمة العقد<input id="contractVal" type="number" min="0" value="5000000"></label><label>نسبة الإنجاز (%)<input id="completePct" type="number" min="0" max="100" value="25"></label><label>قيمة المستخلصات السابقة<input id="previousVal" type="number" min="0" value="500000"></label><label>نسبة الخصم / الاستقطاعات (%)<input id="deductPct" type="number" min="0" max="100" value="5"></label></div><button class="primary full" id="claimBtn">احسب قيمة المستخلص</button><output id="claimResult" class="result">—</output></article>
+  </div>
+
+  <article class="panel cross-section-panel">
+    <div class="row between"><div><h3>حصر القطاعات العرضية والحفر والردم</h3><p class="muted">أدخل المحطات ومساحات الحفر والردم لكل قطاع، وسيتم حساب الكميات بين المحطات بطريقة متوسط المساحتين.</p></div><span class="version-tag">V8.0</span></div>
+    <div class="fields">
+      <label>رقم المحطة / Chainage (م)<input id="xsChain" type="number" min="0" step="0.001" placeholder="مثال: 0"></label>
+      <label>مساحة الحفر (م²)<input id="xsCut" type="number" min="0" step="0.001" value="0"></label>
+      <label>مساحة الردم (م²)<input id="xsFill" type="number" min="0" step="0.001" value="0"></label>
+    </div>
+    <div class="fields">
+      <label>انتفاش ناتج الحفر للنقل (%)<input id="xsSwell" type="number" min="0" max="200" step="0.1" value="0"></label>
+      <label>نسبة الانكماش / فاقد ناتج الحفر (%)<input id="xsShrink" type="number" min="0" max="100" step="0.1" value="0"></label>
+    </div>
+    <p class="muted">الانتفاش يحوّل الحفر من حجم طبيعي إلى حجم مفكك تقديري للنقل. الانكماش يقدّر الجزء المتاح من الحفر بعد التحويل إلى ردم مدموك؛ اضبط القيم من نتائج المشروع.</p>
+    <div class="actions"><button class="primary" id="xsAdd">إضافة القطاع</button><button class="secondary" id="xsCalc">حساب الكميات</button><button class="secondary" id="xsImportTemplate">نموذج CSV</button><label class="file-button">استيراد قطاعات CSV<input type="file" id="xsImport" accept=".csv,text/csv"></label><button class="secondary" id="xsExport">تصدير CSV</button><button class="secondary" id="xsPrint">طباعة التقرير / PDF</button><button class="danger" id="xsClear">مسح القطاعات</button></div>
+    <div class="stats boq-summary xs-summary">
+      <article class="stat"><span>إجمالي الحفر الطبيعي</span><strong id="xsCutTotal">0</strong><small>م³ بنك</small></article>
+      <article class="stat"><span>الحفر المفكك للنقل</span><strong id="xsLooseTotal">0</strong><small>م³ Loose</small></article>
+      <article class="stat"><span>إجمالي الردم المدموك</span><strong id="xsFillTotal">0</strong><small>م³</small></article>
+      <article class="stat"><span>الحفر الصالح المكافئ</span><strong id="xsUsableTotal">0</strong><small>م³ مكافئ مدموك</small></article>
+      <article class="stat"><span>الرصيد النهائي المعدل</span><strong id="xsBalanceTotal">0</strong><small>موجب فائض / سالب عجز</small></article>
+    </div>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>المحطة (م)</th><th>مساحة الحفر (م²)</th><th>مساحة الردم (م²)</th><th>حفر الفترة التالية (م³)</th><th>ردم الفترة التالية (م³)</th><th>الصافي التراكمي الخام (م³)</th><th>الرصيد المعدل التراكمي (م³)</th><th>حذف</th></tr></thead><tbody id="xsRows"><tr><td colspan="8">أضف قطاعين على الأقل لبدء حساب الحجوم.</td></tr></tbody></table></div>
+    <p class="notice">طريقة الحجوم: متوسط المساحتين (Average End Area). الرصيد المعدل = الحفر الطبيعي × (1 − الانكماش) − الردم المدموك، والانتفاش يستخدم فقط لتقدير حجم النقل المفكك. هذه ليست محاكاة Mass Haul كاملة ولا تحدد مسافات النقل أو مواقع الميزان أو صلاحية المواد. راجع معاملات المشروع وطريقة القياس التعاقدية.</p>
+  </article>
+
+</section>
+
+
+<section class="page" id="roadmaster">
+  <div class="page-head"><div><span class="eyebrow">ROAD QUANTITY MASTER PRO · V8.0</span><h1>Road Quantity Master PRO</h1><p>استخراج مساحات الحفر والردم من نقاط القطاع العرضي، ثم حساب الحجوم بين المحطات.</p></div></div>
+  <article class="panel">
+    <h3>إضافة نقطة قطاع عرضي</h3>
+    <p class="muted">أدخل الإزاحة العرضية والمنسوب الطبيعي ومنسوب التصميم. فرق المنسوب = الطبيعي − التصميم؛ الموجب حفر والسالب ردم. أدخل نقاط كل محطة من اليسار إلى اليمين.</p>
+    <div class="fields">
+      <label>المحطة / Chainage (م)<input id="rmChain" type="number" min="0" step="0.001" placeholder="0"></label>
+      <label>الإزاحة العرضية / Offset (م)<input id="rmOffset" type="number" step="0.001" placeholder="-5"></label>
+      <label>منسوب الأرض الطبيعية (م)<input id="rmExisting" type="number" step="0.001" placeholder="12.50"></label>
+      <label>منسوب التصميم (م)<input id="rmDesign" type="number" step="0.001" placeholder="12.20"></label>
+    </div>
+    <div class="actions"><button class="primary" id="rmAddPoint">إضافة النقطة</button><button class="secondary" id="rmTemplate">تنزيل نموذج CSV</button><label class="file-button">استيراد نقاط CSV<input id="rmImport" type="file" accept=".csv,text/csv"></label><button class="secondary" id="rmExport">تصدير الحصر CSV</button><button class="danger" id="rmClear">مسح نقاط الرفع</button></div>
+    <p class="notice">CSV columns: chainage,offset,existing_level,design_level. يجب توفير نقطتين عرضيتين على الأقل لكل محطة، وأن تكون الإزاحات مرتبة. يتم فصل مناطق الحفر والردم عند عبور فرق المنسوب للصفر بخط مستقيم بين النقطتين.</p>
+  </article>
+  <div class="stats boq-summary xs-summary">
+    <article class="stat"><span>عدد المحطات</span><strong id="rmStationCount">0</strong></article>
+    <article class="stat"><span>إجمالي الحفر</span><strong id="rmCutTotal">0</strong><small>م³ بنك</small></article>
+    <article class="stat"><span>إجمالي الردم</span><strong id="rmFillTotal">0</strong><small>م³</small></article>
+    <article class="stat"><span>صافي الحفر − الردم</span><strong id="rmNetTotal">0</strong><small>م³</small></article>
+  </div>
+  <article class="panel"><h3>مساحات القطاعات المحسوبة</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>المحطة</th><th>عدد النقاط</th><th>مساحة الحفر م²</th><th>مساحة الردم م²</th><th>حذف المحطة</th></tr></thead><tbody id="rmRows"><tr><td colspan="5">أضف نقاط القطاع أو استورد ملف CSV.</td></tr></tbody></table></div></article>
+  <article class="panel"><h3>حجوم الحفر والردم بين المحطات</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>من محطة</th><th>إلى محطة</th><th>المسافة م</th><th>حفر م³</th><th>ردم م³</th><th>الصافي م³</th></tr></thead><tbody id="rmVolumeRows"><tr><td colspan="6">يلزم محطتان على الأقل.</td></tr></tbody></table></div><div class="actions"><button class="secondary" id="rmPrint">طباعة التقرير / PDF</button></div></article>
+  <p class="notice">هذه طريقة حساب مساحات هندسية مبسطة من فروق المناسيب بين نقاط متتابعة، ولا تنشئ سطح TIN أو نموذج تضاريس ثلاثي الأبعاد. يجب إدخال نقاط كافية تشمل حدود الطريق والميول الجانبية ونقاط التقاطع، ومراجعة القطاع النموذجي والمواصفات قبل اعتماد الكميات.</p>
+</section>
+
+<section class="page" id="boq">
+  <div class="page-head"><div><span class="eyebrow">BILL OF QUANTITIES ANALYZER</span><h1>محلل جدول الكميات BOQ</h1><p>استورد جدول الكميات بصيغة CSV، راجع البنود واحسب الإجماليات وصدّر نسخة قابلة للفتح في Excel.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>إضافة بند يدوياً</h3><div class="fields">
+      <label>كود البند<input id="boqCode" placeholder="مثال: 301"></label>
+      <label>وصف البند<input id="boqDesc" placeholder="مثال: توريد وفرش طبقة أساس"></label>
+      <label>الوحدة<input id="boqUnit" placeholder="طن / م³ / م²" value="م³"></label>
+      <label>الكمية<input id="boqQty" type="number" min="0" step="0.001" value="0"></label>
+      <label>سعر الوحدة<input id="boqRate" type="number" min="0" step="0.01" value="0"></label>
+    </div><button class="primary full" id="boqAdd">إضافة البند</button></article>
+    <article class="panel"><h3>استيراد وتصدير BOQ</h3><p>ملف CSV بترتيب الأعمدة: code, description, unit, quantity, rate. يمكن حفظه من Excel بصيغة CSV UTF-8.</p>
+      <div class="actions"><label class="file-button">استيراد ملف CSV<input id="boqImport" type="file" accept=".csv,text/csv"></label><button class="secondary" id="boqTemplate">تنزيل نموذج CSV</button><button class="secondary" id="boqExport">تصدير إلى Excel CSV</button></div>
+      <p class="notice">المبالغ الناتجة = الكمية × سعر الوحدة. راجع العملة والضرائب والاستقطاعات وشروط العقد يدوياً قبل اعتماد أي إجمالي.</p>
+    </article>
+  </div>
+  <article class="panel"><div class="row between"><h3>تحليل البنود</h3><button class="danger" id="boqClear">مسح جميع البنود</button></div>
+    <div class="stats boq-summary"><article class="stat"><span>عدد البنود</span><strong id="boqCount">0</strong></article><article class="stat"><span>إجمالي الكميات</span><strong id="boqQtyTotal">0</strong></article><article class="stat"><span>إجمالي القيمة</span><strong id="boqValueTotal">0</strong></article></div>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>الكود</th><th>وصف البند</th><th>الوحدة</th><th>الكمية</th><th>سعر الوحدة</th><th>الإجمالي</th><th>المنفذ فعلياً</th><th>المتبقي</th><th>التقدم</th><th>حذف</th></tr></thead><tbody id="boqRows"><tr><td colspan="10">لا توجد بنود حتى الآن.</td></tr></tbody></table></div>
+  </article>
+  <p class="notice">أداة تحليل وحصر مساعدة. لا تستنتج الأداة وحدها نطاق العمل أو طريقة القياس أو شروط الدفع؛ يجب مطابقة كل بند مع المواصفات وجداول العقد والرسومات المعتمدة.</p>
+</section>
+
+<section class="page" id="quality">
+  <div class="page-head"><div><span class="eyebrow">QA / QC / HSE</span><h1>الجودة والسلامة</h1><p>قوائم فحص قابلة للتأشير ومتابعة نسبة الإنجاز.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><div class="row between"><h3>استلام طبقة الطريق</h3><button class="ghost" id="resetQuality">إعادة ضبط</button></div><div id="qualityChecks" class="check-list"></div><div class="progress"><span id="qualityBar"></span></div><small id="qualityText">0% مكتمل</small></article>
+    <article class="panel"><h3>قائمة السلامة المهنية HSE</h3><div id="hseChecks" class="check-list"></div><div class="progress"><span id="hseBar"></span></div><small id="hseText">0% مكتمل</small></article>
+  </div>
+
+  <div class="grid two">
+    <article class="panel"><h3>سجل اختبارات الجودة QA/QC</h3><div class="fields"><label>نوع الاختبار<input id="qtType" placeholder="Field Density / Core / CBR"></label><label>المحطة / الموقع<input id="qtLocation" placeholder="CH 1+200"></label><label>القيمة المقاسة<input id="qtValue" type="number" step="0.001"></label><label>حد القبول / المرجع<input id="qtSpec" placeholder="حسب مواصفة المشروع"></label><label>الحالة<select id="qtStatus"><option value="pass">مطابق</option><option value="fail">غير مطابق</option><option value="pending">قيد المراجعة</option></select></label><label>التاريخ<input id="qtDate" type="date"></label></div><button class="primary full" id="qtAdd">حفظ نتيجة الاختبار</button><div id="qtList" class="simple-list empty"></div></article>
+    <article class="panel"><h3>تسجيل حالة عدم مطابقة NCR</h3><div class="fields"><label>رقم NCR<input id="ncrNumber" placeholder="NCR-001"></label><label>المحطة / الموقع<input id="ncrLocation" placeholder="موقع الحالة"></label><label class="wide">وصف الحالة<textarea id="ncrDesc" rows="2"></textarea></label><label>الإجراء التصحيحي<textarea id="ncrAction" rows="2"></textarea></label><label>الحالة<select id="ncrStatus"><option value="open">مفتوحة</option><option value="closed">مغلقة</option></select></label></div><button class="primary full" id="ncrAdd">حفظ NCR</button><div id="ncrList" class="simple-list empty"></div></article>
+  </div>
+  <p class="notice">قوائم إرشادية فقط. معايير القبول وتكرار الاختبارات وخطة السلامة تؤخذ من مواصفات العقد والكود المعتمد وخطة المشروع.</p>
+</section>
+
+<section class="page" id="techoffice">
+  <div class="page-head"><div><span class="eyebrow">TECHNICAL OFFICE PRO · V8.0</span><h1>Technical Office PRO</h1><p>تحليل أسعار البنود، وحساب مستخلص مبني على الكميات المنفذة المسجلة في BOQ.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>تحليل سعر بند</h3><div class="fields">
+      <label>اسم / وصف البند<input id="taDesc" placeholder="مثال: تنفيذ طبقة أساس"></label><label>الوحدة<input id="taUnit" value="م³"></label>
+      <label>المواد لكل وحدة<input id="taMaterials" type="number" min="0" step="0.01" value="0"></label><label>العمالة لكل وحدة<input id="taLabor" type="number" min="0" step="0.01" value="0"></label>
+      <label>المعدات لكل وحدة<input id="taEquipment" type="number" min="0" step="0.01" value="0"></label><label>مصروفات مباشرة أخرى لكل وحدة<input id="taOther" type="number" min="0" step="0.01" value="0"></label>
+      <label>مصاريف غير مباشرة وربح (%)<input id="taMarkup" type="number" min="0" max="500" step="0.1" value="10"></label>
+    </div><button class="primary full" id="taCalc">احسب سعر الوحدة</button><output id="taResult" class="result">—</output><button class="secondary full" id="taSave" disabled>حفظ تحليل السعر</button></article>
+    <article class="panel"><h3>مستخلص من كميات BOQ المنفذة</h3><div class="fields"><label>رقم المستخلص<input id="pcNumber" placeholder="IPC-001"></label><label>تاريخ المستخلص<input id="pcDate" type="date"></label><label>استقطاعات (%)<input id="pcDeduction" type="number" min="0" max="100" step="0.1" value="0"></label><label>ضريبة / إضافة (%)<input id="pcTax" type="number" min="0" max="100" step="0.1" value="0"></label></div><p class="muted">يستخدم حقل «المنفذ فعلياً» في جدول BOQ ككمية تراكمية حتى تاريخه. الكمية الحالية = التراكمية − السابق المسجل في مستخلصات هذه الأداة.</p><button class="primary full" id="pcPreview">احتساب المستخلص الحالي</button><output id="pcResult" class="result">—</output><button class="secondary full" id="pcSave" disabled>حفظ المستخلص</button></article>
+  </div>
+  <div class="grid two"><article class="panel"><h3>تحليلات الأسعار المحفوظة</h3><div id="taList" class="simple-list empty">لا توجد تحليلات محفوظة.</div></article><article class="panel"><h3>المستخلصات المحفوظة</h3><div id="pcList" class="simple-list empty">لا توجد مستخلصات محفوظة.</div><button class="secondary" id="pcExport">تصدير سجل المستخلصات CSV</button></article></div>
+  <p class="notice">الحسابات أداة مساعدة وليست نموذج مستخلص تعاقدي نهائي. لا تشمل تلقائياً فروق الأسعار أو الدفعة المقدمة أو ضمان الأعمال أو غرامات التأخير أو حدود الضرائب أو شروط العقد. راجع مستندات العقد واعتمادات الكميات والأسعار.</p>
+</section>
+
+<section class="page" id="project">
+  <div class="page-head"><div><span class="eyebrow">PROJECT CONTROL</span><h1>إدارة المشروع والمهام</h1><p>احفظ بيانات المشروعات وتابع المهام ونسب الإنجاز على هذا الجهاز.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>إضافة مشروع</h3><div class="fields"><label>اسم المشروع<input id="prName" placeholder="مثال: تطوير طريق ..."></label><label>الموقع<input id="prLocation" placeholder="المحافظة / المنطقة"></label><label>المقاول<input id="prContractor" placeholder="اسم المقاول"></label><label>تاريخ البداية<input id="prStart" type="date"></label><label>تاريخ النهاية<input id="prEnd" type="date"></label></div><button class="primary full" id="addProject">حفظ المشروع</button></article>
+    <article class="panel"><h3>إضافة مهمة / تذكير</h3><div class="fields"><label>وصف المهمة<input id="taskName" placeholder="مثال: استلام طبقة الأساس"></label><label>تاريخ الاستحقاق<input id="taskDate" type="date"></label><label>المشروع المرتبط<input id="taskProject" placeholder="اسم المشروع (اختياري)"></label></div><button class="primary full" id="addTask">إضافة المهمة</button><div id="taskList" class="simple-list"></div></article>
+  </div>
+  <article class="panel"><h3>المشروعات المسجلة</h3><div id="projectList" class="simple-list empty">لا توجد مشروعات بعد.</div></article>
+</section>
+
+<section class="page" id="daily">
+  <div class="page-head"><div><span class="eyebrow">SITE DIARY</span><h1>التقرير اليومي للموقع</h1><p>سجل الأعمال والعمالة والمعدات والملاحظات ثم اطبع التقرير أو احفظه.</p></div></div>
+  <article class="panel"><div class="fields">
+    <label>اسم المشروع<input id="dProject" placeholder="اسم المشروع"></label><label>التاريخ<input id="dDate" type="date"></label>
+    <label>حالة الطقس<select id="dWeather"><option>مشمس</option><option>غائم</option><option>ممطر</option><option>عاصف</option></select></label>
+    <label>عدد العمال<input id="dWorkers" type="number" min="0" value="0"></label>
+    <label>عدد المعدات العاملة<input id="dMachines" type="number" min="0" value="0"></label>
+    <label class="wide">الأعمال المنفذة<textarea id="dWork" rows="3" placeholder="وصف الأعمال والكميات المنفذة..."></textarea></label>
+    <label class="wide">المعوقات والملاحظات<textarea id="dNotes" rows="3" placeholder="المعوقات، التوقفات، تعليمات الاستشاري..."></textarea></label>
+  </div><div class="actions"><button class="primary" id="saveReport">حفظ التقرير</button><button class="secondary" id="printReport">طباعة / PDF</button></div></article>
+  <article class="panel"><h3>التقارير المحفوظة</h3><div id="reportList" class="simple-list empty">لا توجد تقارير محفوظة.</div></article>
+</section>
+
+<section class="page" id="stock">
+  <div class="page-head"><div><span class="eyebrow">STORE & MAINTENANCE</span><h1>المخزون وصيانة المعدات</h1><p>سجل الخامات وكميات الوارد والمنصرف وساعات تشغيل المعدات.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>حركة المخزون</h3><div class="fields"><label>اسم الصنف<input id="sItem" placeholder="سن / رمل / بيتومين"></label><label>الكمية<input id="sQty" type="number" min=".01" step=".01" value="1"></label><label>نوع الحركة<select id="sMove"><option value="in">وارد</option><option value="out">منصرف</option></select></label><label>الوحدة<input id="sUnit" placeholder="طن / م³ / لتر" value="طن"></label></div><button class="primary full" id="addStock">تسجيل الحركة</button></article>
+    <article class="panel"><h3>سجل تشغيل وصيانة معدة</h3><div class="fields"><label>اسم المعدة<input id="mMachine" placeholder="قلاب / حفار / هراس"></label><label>ساعات التشغيل<input id="mHours" type="number" min="0" value="8"></label><label>وقود مستهلك (لتر)<input id="mFuel" type="number" min="0" value="0"></label><label>موعد الصيانة القادمة<input id="mService" type="date"></label></div><button class="primary full" id="addMachine">حفظ السجل</button></article>
+  </div>
+  <div class="grid two"><article class="panel"><h3>رصيد المخزون</h3><div id="stockList" class="simple-list empty">لا توجد حركات.</div></article><article class="panel"><h3>سجل المعدات</h3><div id="machineList" class="simple-list empty">لا توجد سجلات.</div></article></div>
+  <article class="panel"><div class="row between"><div><span class="eyebrow">MATERIAL CONTROL PRO</span><h3>متابعة استهلاك الخامات ومقارنة المخطط بالفعلي</h3></div><button class="ghost" id="materialExport">تصدير CSV</button></div><div class="fields"><label>المشروع<input id="matProject" placeholder="اسم المشروع"></label><label>الخامة<input id="matName" placeholder="أسفلت / سن / بيتومين"></label><label>الوحدة<input id="matUnit" value="طن" placeholder="طن / م³ / لتر"></label><label>الكمية المخططة<input id="matPlanned" type="number" min="0" step="0.01" value="0"></label><label>الكمية الفعلية<input id="matActual" type="number" min="0" step="0.01" value="0"></label><label>التاريخ<input id="matDate" type="date"></label></div><button class="primary" id="materialAdd">حفظ متابعة الخامة</button><div id="materialSummary" class="stats" style="margin-top:14px"><article class="stat"><span>إجمالي المخطط</span><strong id="matPlannedTotal">0</strong></article><article class="stat"><span>إجمالي الفعلي</span><strong id="matActualTotal">0</strong></article><article class="stat"><span>الانحراف</span><strong id="matVarianceTotal">0</strong></article></div><div class="table-wrap"><table><thead><tr><th>المشروع</th><th>الخامة</th><th>التاريخ</th><th>المخطط</th><th>الفعلي</th><th>الفرق</th><th>الانحراف %</th><th></th></tr></thead><tbody id="materialRows"><tr><td colspan="8">لا توجد سجلات استهلاك.</td></tr></tbody></table></div><small class="notice">الفرق = الفعلي − المخطط. القيمة الموجبة تعني زيادة الاستهلاك، والسالبة تعني أقل من المخطط. تأكد من توحيد الوحدات ونطاق المقارنة قبل الاعتماد.</small></article>
+</section>
+
+<section class="page" id="interlock"></section>
+
+<section class="page" id="tools"></section>
+
+<section class="page" id="library">
+  <div class="page-head"><div><span class="eyebrow">ENGINEERING KNOWLEDGE</span><h1>المكتبة الهندسية</h1><p>مرجع عملي لخامات الطرق والمعدات والاختبارات وخطوات التنفيذ والاستلام وضبط الجودة.</p></div></div>
+  <input id="libSearch" class="search" placeholder="ابحث باسم الخامة أو المعدة أو الاختبار أو خطوة التنفيذ...">\n  <p class="notice">مرجع إرشادي عام. تُحدد طرق الاختبار وتكراراته وحدود القبول ودرجات الحرارة والسماكات طبقاً لمواصفات العقد والكود المعتمد و ITP وتعليمات الاستشاري. لا تُستخدم القيم العامة بديلاً عن مستندات المشروع.</p>
+  <div id="libraryItems" class="library-list"></div>
+  <div class="panel"><h3>أذكار ورسالة اليوم</h3><p id="dailyDhikr">سبحان الله وبحمده، سبحان الله العظيم.</p><small>تذكير اختياري؛ يمكنك تغيير النص من إعدادات التطبيق.</small></div>
+</section>
+
+<section class="page" id="smart">
+  <div class="page-head"><div><span class="eyebrow">SMART SITE PLANNER</span><h1>مركز التخطيط الذكي</h1><p>أدوات عملية لتخطيط إنتاج الرصف والنقل وتقدير الكميات والتكلفة وحفظ خطط الموقع.</p></div></div>
+  <div class="grid two">
+    <article class="panel"><h3>مخطط طبقات الرصف والتكلفة</h3><p class="muted">احسب مساحة وكمية طبقة الرصف مع الهالك والتكلفة التقديرية.</p><div class="fields">
+      <label>اسم الطبقة<input id="spLayer" value="طبقة الأسفلت السطحية"></label><label>الطول (م)<input id="spLen" type="number" min="0" value="1000"></label>
+      <label>العرض (م)<input id="spWid" type="number" min="0" value="7.5"></label><label>السمك (سم)<input id="spThk" type="number" min="0" step="0.1" value="5"></label>
+      <label>الكثافة (طن/م³)<input id="spDen" type="number" min="0" step="0.01" value="2.35"></label><label>الهالك (%)<input id="spWaste" type="number" min="0" step="0.1" value="3"></label>
+      <label>سعر الطن (عملة المشروع)<input id="spRate" type="number" min="0" step="0.01" value="0"></label>
+    </div><button class="primary full" id="spCalc">احسب الكمية والتكلفة</button><output id="spResult" class="result">—</output><button class="secondary full" id="spSave" disabled>حفظ الخطة</button></article>
+    <article class="panel"><h3>مخطط أسطول القلابات</h3><p>يحسب زمن دورة النقل وإنتاجية القلاب والعدد اللازم لتغذية الفرادة أو الكسارة.</p><div class="fields">
+      <label>مسافة النقل اتجاه واحد (كم)<input id="hfDist" type="number" min="0" step="0.1" value="20"></label><label>سرعة القلاب محملاً (كم/س)<input id="hfLoaded" type="number" min="0.1" value="35"></label>
+      <label>سرعة القلاب فارغاً (كم/س)<input id="hfEmpty" type="number" min="0.1" value="45"></label><label>زمن التحميل (دقيقة)<input id="hfLoad" type="number" min="0" value="6"></label>
+      <label>زمن التفريغ (دقيقة)<input id="hfDump" type="number" min="0" value="3"></label><label>انتظار ومناورة (دقيقة)<input id="hfWait" type="number" min="0" value="5"></label>
+      <label>حمولة القلاب (طن)<input id="hfCap" type="number" min="0.1" value="25"></label><label>كفاءة التشغيل (%)<input id="hfEff" type="number" min="1" max="100" value="85"></label>
+      <label>معدل طلب الموقع (طن/ساعة)<input id="hfTarget" type="number" min="0" value="100"></label>
+    </div><button class="primary full" id="hfCalc">احسب الأسطول المطلوب</button><output id="hfResult" class="result">—</output></article>
+  </div>
+  <div class="grid two">
+    <article class="panel"><h3>مخطط مدة التنفيذ</h3><p>قدّر عدد أيام التنفيذ من الكمية والإنتاجية اليومية وساعات الوردية.</p><div class="fields">
+      <label>إجمالي الكمية (طن أو م³)<input id="dpQty" type="number" min="0" value="5000"></label><label>الإنتاجية في الساعة<input id="dpRate" type="number" min="0" value="120"></label>
+      <label>ساعات الوردية يومياً<input id="dpHours" type="number" min="0" value="8"></label><label>كفاءة الموقع (%)<input id="dpEff" type="number" min="1" max="100" value="80"></label>
+      <label>أيام العمل أسبوعياً<input id="dpDays" type="number" min="1" max="7" value="6"></label>
+    </div><button class="primary full" id="dpCalc">احسب مدة التنفيذ</button><output id="dpResult" class="result">—</output></article>
+    <article class="panel"><h3>خططي المحفوظة</h3><p>احفظ نتائج التخطيط على الجهاز وارجع إليها لاحقاً. تدخل ضمن النسخة الاحتياطية والمزامنة السحابية.</p><div id="smartPlanList" class="simple-list empty">لا توجد خطط محفوظة.</div><button class="secondary" id="printSmart">طباعة الخطط / PDF</button></article>
+  </div>
+  <p class="notice">تنبيه: النتائج تقديرية وليست قيماً تصميمية أو تعاقدية. أدخل السرعات والأزمنة والإنتاجيات المقاسة فعلياً، وراجع قيود الطرق والحمولات والمواصفات وخطة المرور قبل اعتماد عدد المعدات أو البرنامج الزمني.</p>
+</section>
+
+<section class="page" id="ai">
+  <div class="page-head"><div><span class="eyebrow">AI ROAD ENGINEERING ASSISTANT</span><h1>المساعد الهندسي بالذكاء الاصطناعي</h1><p>اسأل عن تنفيذ الطرق والخامات والمعدات والاختبارات والحسابات والمواصفات.</p></div></div>
+  <article class="panel">
+    <div class="ai-notice"><b>مساعد هندسي للمراجعة والتعلّم</b><p>يقدم شرحاً ومقترحات أولية. لا يعتمد التصميم أو نتائج الاختبارات أو قرارات الاستلام؛ راجع مواصفات العقد والكود والمهندس المسؤول.</p></div>
+    <div id="aiChat" class="ai-chat" aria-live="polite"><div class="ai-message assistant"><b>المساعد الهندسي</b><p>أهلاً بك. اكتب سؤالك، مثلاً: اشرح اختبار بروكتور المعدل وخطواته، أو ما خطوات تنفيذ طبقة الأساس؟</p></div></div>
+    <label class="ai-prompt-label" for="aiPrompt">اكتب سؤالك الهندسي</label>
+    <textarea id="aiPrompt" rows="4" maxlength="4000" placeholder="اكتب سؤالك بالتفصيل..."></textarea>
+    <div class="actions"><button class="primary" id="aiSend">إرسال السؤال</button><button class="secondary" id="aiClear">مسح المحادثة</button></div>
+    <p id="aiStatus" class="muted" role="status">يلزم الاتصال بالإنترنت وتسجيل الدخول بالبريد من قسم الإعدادات، مع نشر خدمة الذكاء الاصطناعي على Supabase.</p>
+  </article>
+  <article class="panel"><h3>أمثلة للأسئلة</h3><div class="ai-examples">
+    <button class="secondary" data-ai-example="اشرح اختبار CBR: الهدف، أخذ العينة، الأجهزة، خطوات التنفيذ، الحسابات، التقرير وأسباب عدم قبول النتيجة.">شرح اختبار CBR</button>
+    <button class="secondary" data-ai-example="اكتب خطوات تنفيذ واستلام طبقة Subbase من تجهيز السطح حتى الاختبارات والتوثيق.">تنفيذ طبقة Subbase</button>
+    <button class="secondary" data-ai-example="قارن بين الجريدر والفرادة والمدحلة، واستخدام كل معدة وأهم نقاط فحصها بالموقع.">مقارنة معدات الطرق</button>
+  </div></article>
+</section>
+
+<section class="page" id="settings">
+  <div class="page-head"><div><span class="eyebrow">SETTINGS & ADS</span><h1>الإعدادات والنسخ الاحتياطي</h1><p>تحكم في بياناتك وإعدادات مساحة الإعلانات.</p></div></div>
+  <article class="panel cloud-panel">
+    <div class="row between"><div><span class="eyebrow">CLOUD SYNC</span><h3>الاتصال السحابي والمزامنة</h3></div><span id="cloudStatus" class="cloud-status">غير مُعدّ</span></div>
+    <p>سجّل الدخول بالبريد الإلكتروني لمزامنة بياناتك بين أجهزتك. يظل الحفظ المحلي متاحاً دون إنترنت.</p>
+    <div id="cloudAdvanced">
+      <div class="fields">
+        <label>رابط مشروع Supabase<input id="supabaseUrl" type="url" placeholder="https://xxxx.supabase.co" autocomplete="url"></label>
+        <label>مفتاح Supabase Publishable / anon<input id="supabaseKey" type="password" placeholder="sb_publishable_... أو anon key" autocomplete="off"></label>
+      </div>
+      <div class="actions"><button class="secondary" id="saveCloudConfig">حفظ إعدادات الاتصال</button></div>
+      <small>مهم: يلزم إنشاء جدول المزامنة وتفعيل سياسات الأمان باستخدام ملف SUPABASE_SETUP.sql المرفق. لا تستخدم Service Role Key هنا؛ استخدم Publishable أو anon فقط.</small>
+    </div>
+    <div class="fields">
+      <label class="wide">البريد الإلكتروني لتسجيل الدخول<input id="cloudEmail" type="email" placeholder="name@example.com" autocomplete="email"></label>
+      <label class="wide">كود تسجيل الدخول<input id="cloudCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456"></label>
+    </div>
+    <div class="actions"><button class="primary" id="cloudLogin">إرسال كود الدخول</button><button class="secondary" id="cloudVerify">تأكيد الكود</button><button class="secondary" id="cloudLogout">تسجيل الخروج</button></div>
+    <div class="actions"><button class="primary" id="cloudPush">رفع بيانات هذا الجهاز للسحابة</button><button class="secondary" id="cloudPull">استعادة البيانات من السحابة</button></div>
+    <p id="cloudMessage" class="notice" aria-live="polite">أدخل بريدك الإلكتروني لإرسال كود تسجيل الدخول.</p>
+  </article>
+  <div class="grid two">
+    <article class="panel"><h3>البيانات والنسخ الاحتياطي</h3><p>يتم حفظ البيانات محلياً في متصفح هذا الجهاز.</p><div class="actions"><button class="primary" id="exportData">تصدير نسخة احتياطية JSON</button><label class="file-button">استيراد نسخة احتياطية<input type="file" id="importData" accept="application/json"></label></div><button class="danger" id="clearData">حذف كل البيانات المحلية</button></article>
+    <article class="panel" id="adsPanel" hidden><h3>الخصوصية والإعلانات</h3><p>يعرض التطبيق إعلانات Google AdMob. يمكنك مراجعة أو تغيير اختيارات الموافقة في أي وقت.</p><div class="admob-status" id="admobStatus" role="status" aria-live="polite" hidden></div><div class="actions"><button class="secondary" id="admobPrivacy">خيارات خصوصية الإعلانات</button><button class="secondary" id="admobReward">مشاهدة إعلان اختياري لدعم التطبيق</button></div></article>
+  </div>
+  <div class="panel"><h3>عن التطبيق</h3><p>ROAD ENGINEERING PRO · الإصدار 9.5.0</p><p><b>Developer: Mostafa Daif</b></p><p><a href="privacy-policy.html" target="_blank" rel="noopener">سياسة الخصوصية</a></p><p id="supportRow" hidden>الدعم الفني: <a id="supportMail" href="#"></a></p><p>تطبيق مساعد للحسابات الأولية وإدارة بيانات الموقع. لا يمثل بديلاً عن اللوحات المعتمدة أو المواصفات أو مراجعة المهندس المختص.</p></div>
+</section>
+<footer>© 2026 ROAD ENGINEERING PRO · v9.5.0 · Android + PWA<br><strong class="footer-credit">Created &amp; Developed by Mostafa Daif</strong></footer>
+</main></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app-config.js"></script>
+<script src="supabase.bundle.js"></script>
+<script src="admob.bundle.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="extras.js"></script>
+</body></html>

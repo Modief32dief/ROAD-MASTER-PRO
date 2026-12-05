@@ -1,0 +1,9 @@
+{
+  "appId": "com.mostafadaif.roadengineeringpro",
+  "appName": "ROAD ENGINEERING PRO",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
